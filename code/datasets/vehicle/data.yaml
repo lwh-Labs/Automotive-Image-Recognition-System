@@ -1,0 +1,5 @@
+train: /root/yolov8/datasets/vehicle/train
+val: /root/yolov8/datasets/vehicle/valid
+
+nc: 12
+names: ['ambulance', 'army vehicle', 'auto rickshaw','bus', 'car', 'garbagevan', 'human hauler','minivan', 'motorbike', 'rickshaw','three wheelers -CNG-', 'truck']
